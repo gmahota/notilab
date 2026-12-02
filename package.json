@@ -89,7 +89,7 @@
     "clsx": "^2.1.1",
     "framer-motion": "^14.14.0",
     "jsonwebtoken": "^9.0.3",
-    "lucide-react": "^1.77.0",
+    "lucide-react": "^1.84.0",
     "next": "15.5.29",
     "pg": "^8.22.0",
     "react": "19.3.1",
